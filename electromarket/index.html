@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ElectroMarket — магазин современной электроники">
+  <title>ElectroMarket — магазин электроники</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ElectroMarket — главная"><span class="brand-mark">E</span><span>electro<span class="brand-accent">market</span></span></a>
+    <nav class="desktop-nav"><a href="#catalog">Каталог</a><a href="#deals">Акции</a><a href="#advantages">Покупателям</a></nav>
+    <label class="search desktop-search"><span>⌕</span><input id="search" placeholder="Найти смартфон, ноутбук, наушники…"></label>
+    <div class="header-actions"><button class="icon-btn account-btn" id="accountBtn" title="Личный кабинет">♙ <span>Войти</span></button><button class="icon-btn cart-open" id="cartOpen" title="Корзина">🛒 <span class="desktop-only">Корзина</span><b id="cartCount">0</b></button></div>
+  </header>
+  <main>
+    <section class="hero" id="deals">
+      <div class="hero-copy"><span class="eyebrow">ТЕХНОЛОГИИ БЛИЖЕ, ЧЕМ КАЖЕТСЯ</span><h1>Прокачай свой<br><em>техно-мир!</em></h1><p>Гаджеты, которые вдохновляют. Выбирай любимую технику по приятным ценам.</p><a class="primary-btn" href="#catalog">Выбрать технику <span>→</span></a><div class="hero-note">✦ Быстрая доставка · Гарантия качества</div></div>
+      <div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-tag">NEW<br><b>2026</b></div><div class="device phone"> <div class="phone-screen"><div class="camera"></div><span>EM</span><small>Explore more</small></div></div><div class="device buds"><div class="bud bud-a"></div><div class="bud bud-b"></div></div><div class="device watch"><div class="watch-face">10:28<br><small>MON</small></div></div><div class="spark s1">✦</div><div class="spark s2">✧</div></div>
+    </section>
+    <section class="category-strip" aria-label="Категории">
+      <button class="category active" data-category="Все товары"><span>✦</span>Все товары</button><button class="category" data-category="Смартфоны"><span>▯</span>Смартфоны</button><button class="category" data-category="Ноутбуки"><span>▰</span>Ноутбуки</button><button class="category" data-category="Наушники"><span>♫</span>Наушники</button><button class="category" data-category="Аксессуары"><span>⌁</span>Аксессуары</button>
+    </section>
+    <section class="catalog-section" id="catalog"><div class="section-heading"><div><span class="eyebrow">ВЫБИРАЙ С УДОВОЛЬСТВИЕМ</span><h2>Популярные товары <span>✦</span></h2></div><select id="sort" aria-label="Сортировка"><option value="popular">Сначала популярные</option><option value="low">Сначала дешевле</option><option value="high">Сначала дороже</option></select></div><div class="mobile-search search"><span>⌕</span><input id="mobileSearch" placeholder="Поиск товаров…"></div><div class="product-grid" id="productGrid"></div></section>
+    <section class="promo-row" id="advantages"><div class="promo-card purple"><span class="promo-icon">↗</span><div><b>Оплата без забот</b><p>Удобные способы оплаты</p></div></div><div class="promo-card orange"><span class="promo-icon">➤</span><div><b>Доставка быстро</b><p>Привезём прямо к двери</p></div></div><div class="promo-card blue"><span class="promo-icon">✓</span><div><b>Только оригинал</b><p>Гарантия на каждый товар</p></div></div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">E</span><span>electro<span class="brand-accent">market</span></span></a><span>© 2026 ElectroMarket. Демонстрационный проект.</span><a href="mailto:hello@electromarket.demo">Связаться с нами</a></footer>
+  <nav class="mobile-nav"><a class="selected" href="#">⌂<small>Главная</small></a><a href="#catalog">▦<small>Каталог</small></a><button id="mobileCart">🛒<small>Корзина</small><b id="mobileCartCount">0</b></button><button id="mobileAccount">♙<small>Профиль</small></button></nav>
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer"><div class="drawer-head"><h2>Корзина <span id="cartTitleCount">(0)</span></h2><button class="close" data-close>×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total-line"><span>Итого</span><b id="cartTotal">0 ₽</b></div><button class="primary-btn full" id="checkout">Оформить заказ →</button></div></aside>
+  <section class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle"><button class="close modal-close" data-close>×</button><div class="modal-logo">E</div><h2 id="authTitle">Рады видеть!</h2><p class="muted" id="authSubtitle">Войдите, чтобы продолжить покупки</p><div class="tabs"><button class="tab active" data-auth="login">Вход</button><button class="tab" data-auth="register">Регистрация</button></div><form id="authForm"><label id="nameWrap" class="field hidden">Имя<input id="authName" autocomplete="name" placeholder="Как к вам обращаться"></label><label class="field">Электронная почта<input id="authEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label><label class="field">Пароль<input id="authPassword" type="password" minlength="6" required autocomplete="current-password" placeholder="Не менее 6 символов"></label><button class="primary-btn full" type="submit" id="authSubmit">Войти в аккаунт →</button></form><p class="demo-hint">Демо-администратор: admin@electromarket.ru / admin123</p><p id="authMessage" class="form-message"></p></section>
+  <section class="modal wide-modal" id="accountModal" role="dialog" aria-modal="true"><button class="close modal-close" data-close>×</button><div id="accountContent"></div></section>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>
